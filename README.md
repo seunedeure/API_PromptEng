@@ -1,7 +1,7 @@
 # API_PromptEng
 My fisrt API to test prompt engineering capacity
 
-🎯 Final Goal
+## Final Goal
 
 From your terminal, you will be able to run:
 
@@ -19,17 +19,18 @@ Send a prompt directly from the command line
 Receive and display the AI’s response
 We will start with OpenAI (the simplest option for beginners), and introduce Anthropic at the end.
 
-1️ Prerequisites
-✔️ Python
+## Prerequisites
+1. Python and environment
 
 First, make sure Python is installed on your system:
 python --version
 Python 3.9 or higher is recommended.
 
-✔️ Create a Virtual Environment (Optional but Recommended)
+Create a Virtual Environment (Optional but Recommended)
 python -m venv venv
 source venv/bin/activate      # macOS / Linux
 venv\Scripts\activate         # Windows
+
 
 2️ Install the OpenAI Library
 pip install openai
